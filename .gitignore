@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+models/
+screenshots/
+run.log
+run2.log
+*.egg-info/
+dist/
+build/
+.env

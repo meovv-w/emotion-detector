@@ -1,0 +1,29 @@
+# Real-Time Emotion & Credibility Analyzer - Dependencies
+# =========================================================
+
+# Core UI
+PyQt5>=5.15.0
+
+# Screen capture
+mss>=9.0.0
+
+# Computer vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Face emotion recognition
+fer>=22.5.1
+
+# Audio capture
+sounddevice>=0.4.6
+webrtcvad>=2.0.10
+
+# Speech-to-text (GPU accelerated)
+faster-whisper>=1.0.0
+
+# Global hotkeys
+keyboard>=0.13.5
+pynput>=1.7.6
+
+# Optional: screen subtitle OCR
+# pytesseract>=0.3.10   # Requires Tesseract installed separately
